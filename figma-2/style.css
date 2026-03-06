@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: "Inter", sans-serif;
+}
+
+.contianer {
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 30px;
+    margin: 0 auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar-items {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: red;
+}
+
+.showcase {
+    margin-top: 100px;
+}
+
+.showcase-items {
+    display: flex;
+}
+
+.showcase-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.showcase-left h1 {
+    font-size: 52px;
+    line-height: 62px;
+}
+
+.showcase-left p {
+    font-size: 21px;
+    line-height: 32px;
+    font-weight: 500;
+}
+
+.showcase-btn {
+    background-color: red;
+    color: white;
+    height: 64px;
+    width: 312px;
+    font-size: 24px;
+    border-radius: 8px;
+    transition: 0.2s;
+    border: none;
+}
+
+.showcase-btn:hover {
+    color: black;
+    background-color: white;
+}
+
+.help {
+    background-color: #F4F6F8;
+    padding: 100px 0;
+}
+
+.help-title {
+    display: flex;
+    flex-direction: column;
+    max-width: 1024px;
+    margin: 0 auto;
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+    position: relative;
+}
+
+.help-title h2 {
+    font-size: 44px;
+    line-height: 54px;
+    font-weight: 800;
+}
+
+.help-title p {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.help-title button {
+    width: 235px;
+    height: 56px;
+}
+
+.help-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.help-card {
+    background-color: white;
+    border-radius: 16px;
+    position: relative;
+    padding: 30px 100px 100px 30px;
+}
+
+.help-card h3 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 700px;
+}
+
+.help-card p {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400px;
+    color: rgb(36, 35, 35);
+}
+
+.help-card img {
+    position: absolute;
+    left: 200px;
+    bottom: 10px;
+}
+
+.help-card1 {
+    background-color: white;
+    border-radius: 16px;
+    position: relative;
+    padding: 30px 100px 100px 30px;
+}
+
+.help-card1 h3 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 700px;
+}
+
+.help-card1 p {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400px;
+    color: rgb(36, 35, 35);
+}
+
+.help-card1 img {
+    position: absolute;
+    left: 300px;
+    bottom: 40px;
+}
+
+.ish-suhbati {
+    display: flex;
+    position: relative;
+    gap: 60px;
+}
+
+.ish-suhbati1 {
+    position: relative;
+    margin-left: -220px;
+
+}
+
+.ish-suhbati2 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 60px 0;
+}
+
+.biz-haqimizda {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.biz-haqimizda h4 {
+    font-size: 44px;
+    font-weight: 900;
+}
+
+.biz-haqimizda p {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.loges {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.loges1 {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.loges img {
+    background-color: red;
+    border-radius: 60px;
+    border: 4px solid red;
+}
+
+.loges p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.logo-p {
+    font-size: 16px;
+    font-weight: 500;
+    border: 4px solid #FA002C26;
+    border-radius: 10px;
+    width: 488px;
+    height: 72px;
+    padding: 16px;
+}
+
+.ish-suhbati2 button {
+    width: 235px;
+    height: 56px;
+}
+
+.avto {
+    background-color: #F4F6F8;
+}
+
+.avto1 {
+    padding: 80px 0;
+}
+
+.avto-qustion {
+    margin: 30px 64px;
+}
+
+.avto-cards {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.belgi1 {
+    position: absolute;
+    margin-left: -1290px;
+}
+
+.belgi2 {
+    position: absolute;
+    margin-left: 1290px;
+}
+
+.avto-card {
+    background-color: white;
+    padding: 16px;
+}
+
+h1 {
+    font-size: 44px;
+    font-weight: 800;
+}
+
+.avto-qustion p {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.chiziq {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.avto-malumot {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.avto-malumot h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.avto-malumot p {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.avto-narx {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.avto-narx1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.avto-narx2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    width: 363px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    border: none;
+    transition: 0.2s;
+}
+
+button:hover {
+    color: black;
+    background-color: white;
+}
+
+.avto2-2 {
+    display: flex;
+    padding: 100px 0;
+    justify-content: center;
+    gap: 16px;
+}
+
+h2 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.million {
+    margin-left: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.million p {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.avto-rasm {
+    margin-right: 64px;
+}
+
+.million button {
+    width: 240px;
+    height: 56px;
+}
+
+.abzor {
+    background-color: #F4F6F8;
+    padding: 80px 0;
+}
+
+.abzor1 {
+    position: relative;
+    margin: 0 auto;
+}
+
+.abzor-h2 {
+    text-align: center;
+}
+
+.abzor-p {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.abzor-rasmlar {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.avtomobil5 {
+    margin-left: -250px;
+    margin-top: 64px;
+}
+
+.avtomobil7 {
+    margin-top: 64px;
+}
+
+.abzor2 {
+    display: flex;
+    gap: 60px;
+    margin-top: 100px;
+    align-items: center;
+}
+
+.mavzu h4 {
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.mavzu button {
+    margin-top: 30px;
+    width: 248px;
+    height: 56px;
+}
